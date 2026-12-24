@@ -227,7 +227,7 @@ footer p{margin:0 0 8px;font-size:.93rem}
         <ul class="ticks">
           <li><span class="ic">✓</span> Private, saaf-suthre therapy rooms</li>
           <li><span class="ic">✓</span> Trained therapists, professional service</li>
-          <li><span class="ic">✓</span> Raat 12 baje tak open — office ke baad bhi aa sakte hain</li>
+          <li><span class="ic">✓</span> Raat 10 baje tak open — office ke baad bhi aa sakte hain</li>
           <li><span class="ic">✓</span> Bagda Misthan Bhandar ke paas, aasaani se milne wali location</li>
         </ul>
         <a class="btn btn-line" href="#services">Services Dekhein ↓</a>
@@ -294,7 +294,7 @@ footer p{margin:0 0 8px;font-size:.93rem}
         </div>
         <p style="font-weight:700;margin:0 0 10px">Jaldi hai? Seedha call karein:</p>
         <a class="btn btn-gold" href="tel:+918696450228">📞 +91 86964 50228</a>
-        <p class="note">Open daily: subah 10 baje se raat 12 baje tak.</p>
+        <p class="note">Open daily: subah 10 baje se raat 10 baje tak.</p>
       </div>
       <form id="bookForm">
         <label>Aapka naam
@@ -382,7 +382,7 @@ footer p{margin:0 0 8px;font-size:.93rem}
     <div class="foot-grid">
       <div>
         <h2>Iconic Thai Spa</h2>
-        <p>Thai shanti, ab Sikar Road par.<br>Har din subah 10 se raat 12 baje tak.</p>
+        <p>Thai shanti, ab Sikar Road par.<br>Har din subah 10 se raat 10 baje tak.</p>
       </div>
       <div>
         <p><b style="color:#fff8ea">Address</b></p>
@@ -443,11 +443,11 @@ document.getElementById('durChips').addEventListener('click',function(e){
   this.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});
   c.classList.add('on'); duration=c.getAttribute('data-v');
 });
-/* time slots 10 AM – 11 PM */
+/* time slots 10 AM – 9:30 PM */
 var timeSel=document.getElementById('fTime');
-for(var h=10;h<=23;h++){
+for(var h=10;h<=21;h++){
   ['00','30'].forEach(function(m){
-    if(h===23 && m==='30') return;
+    
     var hr=h%12===0?12:h%12, ap=h<12?'AM':'PM';
     var o=document.createElement('option'); o.textContent=hr+':'+m+' '+ap; timeSel.appendChild(o);
   });
@@ -462,7 +462,7 @@ dEl.value=iso; dEl.min=iso;
   var h=now.getHours(); var open=h>=10 && h<22;
   document.getElementById('openDot').className='dot'+(open?'':' closed');
   document.getElementById('openText').textContent = open
-    ? 'Abhi Open hai · Raat 12 baje tak'
+    ? 'Abhi Open hai · Raat 10 baje tak'
     : 'Abhi band hai · Subah 10 baje khulega';
 })();
 /* hours table */
