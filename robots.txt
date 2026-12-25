@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://iconic-thai-spa.vercel.app/sitemap.xml
